@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: Promise<{ drug: str
   if (!drug) return {};
   const name = drugDisplayName(drug);
   return {
-    title: `${name} Recalls & Free Safety Alerts | SafeTrack`,
-    description: `Track FDA recalls for ${name}. See recent ${drug.generic} recalls and get free email alerts when a new recall is issued.`,
+    title: drug.seoTitle ?? `${name} Recalls & Free Safety Alerts | SafeTrack`,
+    description: drug.seoDescription ?? `Track FDA recalls for ${name}. See recent ${drug.generic} recalls and get free email alerts when a new recall is issued.`,
   };
 }
 

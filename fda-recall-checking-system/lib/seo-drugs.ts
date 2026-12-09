@@ -14,6 +14,9 @@ export type SeoDrug = {
   brands: string[];
   /** Short plain-language description of what the drug is for */
   what: string;
+  /** Optional per-page SEO overrides; when absent, the page template builds title/description from the fields above */
+  seoTitle?: string;
+  seoDescription?: string;
 };
 
 export const SEO_DRUGS: SeoDrug[] = [
@@ -21,7 +24,7 @@ export const SEO_DRUGS: SeoDrug[] = [
   { slug: "levothyroxine", generic: "levothyroxine", brands: ["Synthroid"], what: "a thyroid hormone replacement taken daily for hypothyroidism" },
   { slug: "lisinopril", generic: "lisinopril", brands: ["Prinivil", "Zestril"], what: "an ACE inhibitor widely prescribed for high blood pressure" },
   { slug: "metformin", generic: "metformin", brands: ["Glucophage"], what: "a first-line medication for type 2 diabetes" },
-  { slug: "amlodipine", generic: "amlodipine", brands: ["Norvasc"], what: "a calcium channel blocker prescribed for high blood pressure and chest pain" },
+  { slug: "amlodipine", generic: "amlodipine", brands: ["Norvasc"], what: "a calcium channel blocker prescribed for high blood pressure and chest pain", seoTitle: "Amlodipine Recall 2026: FDA List & Lot Numbers | SafeTrack", seoDescription: "See all FDA amlodipine (Norvasc) recalls, including the Oct 2026 failed-dissolution recalls by Macleods and Ascend. Check lot numbers and get free recall alerts." },
   { slug: "metoprolol", generic: "metoprolol", brands: ["Lopressor", "Toprol"], what: "a beta blocker used for high blood pressure and heart conditions" },
   { slug: "losartan", generic: "losartan", brands: ["Cozaar"], what: "an ARB blood pressure medication" },
   { slug: "gabapentin", generic: "gabapentin", brands: ["Neurontin"], what: "a medication commonly prescribed for nerve pain" },
