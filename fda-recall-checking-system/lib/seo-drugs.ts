@@ -22,7 +22,7 @@ export type SeoDrug = {
 export const SEO_DRUGS: SeoDrug[] = [
   { slug: "atorvastatin", generic: "atorvastatin", brands: ["Lipitor"], what: "a cholesterol-lowering statin taken daily by millions of Americans" },
   { slug: "levothyroxine", generic: "levothyroxine", brands: ["Synthroid"], what: "a thyroid hormone replacement taken daily for hypothyroidism" },
-  { slug: "lisinopril", generic: "lisinopril", brands: ["Prinivil", "Zestril"], what: "an ACE inhibitor widely prescribed for high blood pressure" },
+  { slug: "lisinopril", generic: "lisinopril", brands: ["Prinivil", "Zestril"], what: "an ACE inhibitor widely prescribed for high blood pressure", seoTitle: "Lisinopril Recall: FDA List & Lot Numbers | SafeTrack", seoDescription: "FDA lisinopril recalls, including Lupin's June 2025 Class II recall (D-0532-2025) — a foreign tablet found in a sealed bottle. Lot numbers + free alerts." },
   { slug: "metformin", generic: "metformin", brands: ["Glucophage"], what: "a first-line medication for type 2 diabetes" },
   { slug: "amlodipine", generic: "amlodipine", brands: ["Norvasc"], what: "a calcium channel blocker prescribed for high blood pressure and chest pain", seoTitle: "Amlodipine Recall 2026: FDA List & Lot Numbers | SafeTrack", seoDescription: "See all FDA amlodipine (Norvasc) recalls, including the Oct 2026 failed-dissolution recalls by Macleods and Ascend. Check lot numbers and get free recall alerts." },
   { slug: "metoprolol", generic: "metoprolol", brands: ["Lopressor", "Toprol"], what: "a beta blocker used for high blood pressure and heart conditions" },
